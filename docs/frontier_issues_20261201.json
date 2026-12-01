@@ -1,0 +1,63 @@
+{
+  "journals": [
+    {
+      "id": "aer",
+      "name": "American Economic Review (AER)",
+      "volume": 116,
+      "issue": 11,
+      "year": 2026,
+      "month": "November",
+      "verified_on": "2026-12-01",
+      "issue_url": "https://www.aeaweb.org/issues/867",
+      "expected_count": 10
+    },
+    {
+      "id": "jpe",
+      "name": "Journal of Political Economy (JPE)",
+      "volume": 134,
+      "issue": 10,
+      "year": 2026,
+      "month": "October",
+      "verified_on": "2026-12-01",
+      "issue_url": "https://www.journals.uchicago.edu/toc/jpe/2026/134/10",
+      "issn": "0022-3808",
+      "expected_count": 8
+    },
+    {
+      "id": "qje",
+      "name": "Quarterly Journal of Economics (QJE)",
+      "volume": 141,
+      "issue": 4,
+      "year": 2026,
+      "month": "November",
+      "verified_on": "2026-12-01",
+      "issue_url": "https://academic.oup.com/qje/issue/141/4",
+      "issn": "0033-5533",
+      "expected_count": 15
+    },
+    {
+      "id": "restud",
+      "name": "Review of Economic Studies (REStud)",
+      "volume": 93,
+      "issue": 6,
+      "year": 2026,
+      "month": "November",
+      "verified_on": "2026-12-01",
+      "issue_url": "https://academic.oup.com/restud/issue/93/6",
+      "issn": "0034-6527",
+      "expected_count": 18
+    },
+    {
+      "id": "ecta",
+      "name": "Econometrica",
+      "volume": 94,
+      "issue": 6,
+      "year": 2026,
+      "month": "November",
+      "verified_on": "2026-12-01",
+      "issue_url": "https://www.econometricsociety.org/publications/econometrica/browse/issue/2026/11/6",
+      "expected_count": 13
+    }
+  ],
+  "verification_notes": "官网 current issue / issues 于2026-12-01核对：AER仍116(11)，JPE仍134(10)，QJE仍141(4)；REStud为93(6)，Econometrica为94(6)。Econometrica13篇Original Articles含1篇Comment，排除2篇Online Only Corrections及前后页。"
+}

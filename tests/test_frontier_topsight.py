@@ -60,6 +60,12 @@ class FrontierSafetyTests(unittest.TestCase):
         self.selection={'reviewed':True,'topics':{},'journals':{'American Economic Review':['a']}}
         with self.assertRaises(ValueError): u.merge(self.old,self.batch,self.selection)
 
+    def test_success_clears_previous_failure_notice(self):
+        self.old['working_check'] = {'status': 'failed', 'error': 'topsight_unreachable'}
+        result = u.merge(self.old, self.batch, self.selection)
+        self.assertEqual(result['working_check']['status'], 'complete')
+        self.assertEqual(result['working_check']['error'], '')
+
     def test_old_nber_and_input_unchanged(self):
         before=copy.deepcopy(self.old)
         result=u.merge(self.old,self.batch,self.selection)

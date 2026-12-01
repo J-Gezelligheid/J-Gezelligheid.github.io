@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def load(p): return json.loads(p.read_text(encoding='utf-8'))
 def write(p,d): p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-def research(t): return not re.match(r'^(front\s?matter|back\s?matter|recent referees|jpe turnaround|editorial|contents|cover)',t.strip(),re.I)
+def research(t): return not re.match(r'^(front\s?matter|back\s?matter|recent referees|jpe turnaround|editorial|contents|cover|correction to|corrigendum|erratum)',t.strip(),re.I)
 def get(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'personal-homepage-metadata/1.0'}),timeout=45) as r:return r.read().decode('utf-8')
 def records(spec,cache,cached):
@@ -53,7 +53,8 @@ def main():
   previous=(j.get('year',0),j.get('volume',0),j.get('issue',0))
   if all(previous) and (spec['year'],spec['volume'],spec['issue']) < previous:raise ValueError('Refusing older issue')
   papers=records(spec,a.cache,a.cached)
-  j.update(papers=papers,issue_title=f"Volume {spec['volume']}, Issue {spec['issue']} ({spec['month']} {spec['year']})",issue_url=spec['issue_url'],source='出版社卷期核对 / Crossref 目录元数据',updated_at=stamp,checked_at=stamp,status='updated',volume=spec['volume'],issue=spec['issue'],year=spec['year'],toc_scope='research_articles',error=None)
+  changed = papers != j['papers'] or (spec['year'],spec['volume'],spec['issue']) != previous
+  j.update(papers=papers,issue_title=f"Volume {spec['volume']}, Issue {spec['issue']} ({spec['month']} {spec['year']})",issue_url=spec['issue_url'],source='出版社卷期核对 / Crossref 目录元数据',updated_at=stamp if changed else j['updated_at'],checked_at=stamp,status='updated',volume=spec['volume'],issue=spec['issue'],year=spec['year'],toc_scope='research_articles',error=None)
   print(spec['id'],j['issue_title'],len(papers))
  assert data['working']==old['working'] and data['nber']==old['nber']
  data['updated_at']=stamp

@@ -21,6 +21,7 @@ title: Frontier
 
 <section id="working-papers" lang="zh-CN">
   <h2>工作论文 · 主题选读</h2>
+  {% if frontier.working_check.status == 'failed' %}<p class="frontier-notice">{{ frontier.working_check.checked_at | date: '%Y-%m-%d' }}：TopSight 检索暂不可用，工作论文保留原选文，各主题收录日期见下方。</p>{% endif %}
   <p>涵盖劳动、贸易、宏观、发展、产业组织、公共经济学、计量、理论与行为经济学。{{ frontier.working.window_note | escape }}。中文导读由 TopSight 提供，不替代原文与识别策略核查。</p>
   <div class="frontier-tools" hidden>
     <label for="frontier-search">搜索题名、作者或关键词</label>
@@ -66,7 +67,7 @@ title: Frontier
   <h2>来源与阅读说明</h2>
   <p>本期工作论文来自 <a href="https://topsight.net/">TopSight</a> 的主题检索，经摘要层面的相关性检查后选入。检索覆盖有限候选池，不构成完整文献清单，也不代表已完成全文核验。工作论文可能继续修订，引用时请核对作者与版本。</p>
   <p>中文题名与导读为来源提供的辅助阅读内容；历史期刊栏目保留原站机器译文。模型推论、相关性结果和因果识别的适用条件请以英文原文为准。缺少原文链接的记录保留题名、作者及来源编号，不补造链接。</p>
-  <details><summary>本次检索通道状态</summary>
+  <details><summary>最近一次成功收录时的检索通道状态</summary>
     <ul>{% for check in frontier.source_checks %}<li>{{ check.term | escape }}{% if check.journal and check.journal != '' %} · {{ check.journal | escape }}{% endif %}：{% if check.ok %}{% for lane in check.lanes %}{{ lane[0] | escape }} / {{ lane[1].status | escape }}{% unless forloop.last %}；{% endunless %}{% endfor %}{% else %}请求失败{% endif %}</li>{% endfor %}</ul>
     <p>complete 表示本次请求成功，不表示收录完整；empty 表示未返回记录；failed 表示该通道暂不可用。非五大期刊结果不纳入期刊栏目。期刊目录来自出版社 / Crossref；工作论文来自 TopSight；NBER 往期存档单独展示。</p>
   </details>

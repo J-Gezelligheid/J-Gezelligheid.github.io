@@ -5,7 +5,7 @@ spec=importlib.util.spec_from_file_location('journals',Path(__file__).resolve().
 u=importlib.util.module_from_spec(spec);spec.loader.exec_module(u)
 class IssueSafety(unittest.TestCase):
  def test_nonresearch_removed(self):
-  for title in [' Front Matter\n','Backmatter of Econometrica','Recent Referees','JPE Turnaround Times']:
+  for title in [' Front Matter\n','Backmatter of Econometrica','Recent Referees','JPE Turnaround Times','Correction to a paper','Corrigendum','Erratum']:
    self.assertFalse(u.research(title))
   self.assertTrue(u.research('The Employment Effects of a Guaranteed Income'))
  def test_partial_directory_rejected(self):

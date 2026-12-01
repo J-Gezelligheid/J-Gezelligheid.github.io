@@ -164,6 +164,8 @@ def merge(previous, batch, selections):
     data['source_checks'] = statuses
     if selected_keys or any(selections.get('journals', {}).values()):
         data['updated_at'] = stamp
+    if selected_keys:
+        data['working_check'] = {'checked_at': stamp, 'status': 'complete', 'error': ''}
     return data
 
 

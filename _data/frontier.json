@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-02T01:30:42.522215+00:00",
+  "updated_at": "2026-12-01T09:13:26.986240+00:00",
   "translation": {
     "engine": "kimi",
     "model": "moonshot-v1-8k",
@@ -184,7 +184,7 @@
       "updated_at": "2026-11-02T01:30:42.522215+00:00",
       "source": "出版社卷期核对 / Crossref 目录元数据",
       "status": "updated",
-      "checked_at": "2026-11-02T01:30:42.522215+00:00",
+      "checked_at": "2026-12-01T09:13:26.986240+00:00",
       "volume": 116,
       "issue": 11,
       "year": 2026,
@@ -339,7 +339,7 @@
       "updated_at": "2026-11-02T01:30:42.522215+00:00",
       "source": "出版社卷期核对 / Crossref 目录元数据",
       "status": "updated",
-      "checked_at": "2026-11-02T01:30:42.522215+00:00",
+      "checked_at": "2026-12-01T09:13:26.986240+00:00",
       "volume": 134,
       "issue": 10,
       "year": 2026,
@@ -628,7 +628,7 @@
       "updated_at": "2026-11-02T01:30:42.522215+00:00",
       "source": "出版社卷期核对 / Crossref 目录元数据",
       "status": "updated",
-      "checked_at": "2026-11-02T01:30:42.522215+00:00",
+      "checked_at": "2026-12-01T09:13:26.986240+00:00",
       "volume": 141,
       "issue": 4,
       "year": 2026,
@@ -636,19 +636,20 @@
     },
     {
       "name": "Review of Economic Studies (REStud)",
-      "issue_title": "Volume 93, Issue 5 (October 2026)",
-      "issue_url": "https://academic.oup.com/restud/issue/93/5",
+      "issue_title": "Volume 93, Issue 6 (November 2026)",
+      "issue_url": "https://academic.oup.com/restud/issue/93/6",
       "papers": [
         {
-          "title_en": "Markups Across Space and Time",
-          "doi": "10.1093/restud/rdaf098",
+          "title_en": "Quantifying Supply-Side Climate Policies",
+          "doi": "10.1093/restud/rdag024",
           "authors": [
-            "Eric Anderson",
-            "Sergio Rebelo",
-            "Arlene Wong"
+            "Lassi Ahlvik",
+            "Jørgen Juel Andersen",
+            "Jonas Hveding Hamang",
+            "Torfinn Harding"
           ],
-          "pages": "2847-2874",
-          "url": "https://doi.org/10.1093/restud/rdaf098",
+          "pages": "3463-3493",
+          "url": "https://doi.org/10.1093/restud/rdag024",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -658,14 +659,17 @@
           "year": 2026
         },
         {
-          "title_en": "The Macroeconomics of Irreversibility",
-          "doi": "10.1093/restud/rdag001",
+          "title_en": "Narratives about the Macroeconomy",
+          "doi": "10.1093/restud/rdag014",
           "authors": [
-            "Isaac Baley",
-            "Andrés Blanco"
+            "Peter Andre",
+            "Ingar Haaland",
+            "Christopher Roth",
+            "Mirko Wiederholt",
+            "Johannes Wohlfart"
           ],
-          "pages": "2875-2911",
-          "url": "https://doi.org/10.1093/restud/rdag001",
+          "pages": "3494-3533",
+          "url": "https://doi.org/10.1093/restud/rdag014",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -675,13 +679,16 @@
           "year": 2026
         },
         {
-          "title_en": "Patent Term, Innovation, and the Role of Technology Disclosure Externalities",
-          "doi": "10.1093/restud/rdag005",
+          "title_en": "Inference Based on Time-Varying SVARs Identified with Sign Restrictions",
+          "doi": "10.1093/restud/rdag008",
           "authors": [
-            "Fabio Bertolotti"
+            "Jonas E Arias",
+            "Juan F Rubio-Ramírez",
+            "Minchul Shin",
+            "Daniel F Waggoner"
           ],
-          "pages": "2912-2949",
-          "url": "https://doi.org/10.1093/restud/rdag005",
+          "pages": "3534-3563",
+          "url": "https://doi.org/10.1093/restud/rdag008",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -691,14 +698,17 @@
           "year": 2026
         },
         {
-          "title_en": "Diversification, Market Entry, and the Global Internet Backbone",
-          "doi": "10.1093/restud/rdaf097",
+          "title_en": "Gendered Spheres of Learning and Household Decision-Making over Fertility",
+          "doi": "10.1093/restud/rdag020",
           "authors": [
-            "El Hadi Caoui",
-            "Andrew Steck"
+            "Nava Ashraf",
+            "Maxim Bakhtin",
+            "Erica Field",
+            "Alessandra Voena",
+            "Roberta Ziparo"
           ],
-          "pages": "2950-2985",
-          "url": "https://doi.org/10.1093/restud/rdaf097",
+          "pages": "3564-3594",
+          "url": "https://doi.org/10.1093/restud/rdag020",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -708,14 +718,14 @@
           "year": 2026
         },
         {
-          "title_en": "Inflation Risk and the Finance-Growth Nexus",
-          "doi": "10.1093/restud/rdaf108",
+          "title_en": "Jumpstarting an International Currency",
+          "doi": "10.1093/restud/rdag011",
           "authors": [
-            "Alexandre Corhay",
-            "Jincheng Tong"
+            "Saleem Bahaj",
+            "Ricardo Reis"
           ],
-          "pages": "2986-3022",
-          "url": "https://doi.org/10.1093/restud/rdaf108",
+          "pages": "3595-3626",
+          "url": "https://doi.org/10.1093/restud/rdag011",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -725,13 +735,14 @@
           "year": 2026
         },
         {
-          "title_en": "Education and the Margins of Cyclical Adjustment in the Labour Market",
-          "doi": "10.1093/restud/rdag002",
+          "title_en": "Destabilizing Capital Flows amid Global Inflation",
+          "doi": "10.1093/restud/rdag007",
           "authors": [
-            "Cynthia L Doniger"
+            "Julien Bengui",
+            "Louphou Coulibaly"
           ],
-          "pages": "3023-3053",
-          "url": "https://doi.org/10.1093/restud/rdag002",
+          "pages": "3627-3661",
+          "url": "https://doi.org/10.1093/restud/rdag007",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -741,14 +752,17 @@
           "year": 2026
         },
         {
-          "title_en": "The Illiquidity of Water Markets",
-          "doi": "10.1093/restud/rdag004",
+          "title_en": "Investing in Influence: Investors, Portfolio Firms, and Political Giving",
+          "doi": "10.1093/restud/rdag010",
           "authors": [
-            "Javier D Donna",
-            "José-Antonio Espín-Sánchez"
+            "Marianne Bertrand",
+            "Matilde Bombardini",
+            "Raymond Fisman",
+            "Francesco Trebbi",
+            "Eyub Yegen"
           ],
-          "pages": "3054-3085",
-          "url": "https://doi.org/10.1093/restud/rdag004",
+          "pages": "3662-3695",
+          "url": "https://doi.org/10.1093/restud/rdag010",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -758,18 +772,18 @@
           "year": 2026
         },
         {
-          "title_en": "Selection in Surveys: Using Randomized Incentives to Detect and Account for Nonresponse Bias",
-          "doi": "10.1093/restud/rdag003",
+          "title_en": "Do The Effects of Nudges Persist? Theory and Evidence from 38 Natural Field Experiments",
+          "doi": "10.1093/restud/rdag012",
           "authors": [
-            "Deniz Dutz",
-            "Ingrid Huitfeldt",
-            "Santiago Lacouture",
-            "Magne Mogstad",
-            "Alexander Torgovitsky",
-            "Winnie van Dijk"
+            "Alec Brandon",
+            "Paul J Ferraro",
+            "John A List",
+            "Robert D Metcalfe",
+            "Michael K Price",
+            "Florian Rundhammer"
           ],
-          "pages": "3086-3132",
-          "url": "https://doi.org/10.1093/restud/rdag003",
+          "pages": "3696-3718",
+          "url": "https://doi.org/10.1093/restud/rdag012",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -779,14 +793,17 @@
           "year": 2026
         },
         {
-          "title_en": "Devaluations, Deposit Dollarization, and Household Heterogeneity",
-          "doi": "10.1093/restud/rdaf109",
+          "title_en": "De Gustibus and Disputes about Reference Dependence",
+          "doi": "10.1093/restud/rdag023",
           "authors": [
-            "Francesco Ferrante",
-            "Nils Gornemann"
+            "Pol Campos-Mercade",
+            "Lorenz Goette",
+            "Thomas Graeber",
+            "Alexandre Kellogg",
+            "Charles Sprenger"
           ],
-          "pages": "3133-3172",
-          "url": "https://doi.org/10.1093/restud/rdaf109",
+          "pages": "3719-3745",
+          "url": "https://doi.org/10.1093/restud/rdag023",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -796,15 +813,15 @@
           "year": 2026
         },
         {
-          "title_en": "Life-Cycle Wages and Human Capital Investments: Selection and Missing Data",
-          "doi": "10.1093/restud/rdaf099",
+          "title_en": "Optimal Decision Rules When Payoffs are Partially Identified",
+          "doi": "10.1093/restud/rdag017",
           "authors": [
-            "Laurent Gobillon",
-            "Thierry Magnac",
-            "Sébastien Roux"
+            "Timothy Christensen",
+            "Hyungsik Roger Moon",
+            "Frank Schorfheide"
           ],
-          "pages": "3173-3208",
-          "url": "https://doi.org/10.1093/restud/rdaf099",
+          "pages": "3746-3777",
+          "url": "https://doi.org/10.1093/restud/rdag017",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -814,14 +831,15 @@
           "year": 2026
         },
         {
-          "title_en": "Bank Information Production Over the Business Cycle",
-          "doi": "10.1093/restud/rdaf107",
+          "title_en": "Unpacking Aggregate Welfare in a Spatial Economy",
+          "doi": "10.1093/restud/rdag021",
           "authors": [
-            "Cooper Howes",
-            "Gregory Weitzner"
+            "Eric Donald",
+            "Masao Fukui",
+            "Yuhei Miyauchi"
           ],
-          "pages": "3209-3244",
-          "url": "https://doi.org/10.1093/restud/rdaf107",
+          "pages": "3778-3811",
+          "url": "https://doi.org/10.1093/restud/rdag021",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -831,14 +849,13 @@
           "year": 2026
         },
         {
-          "title_en": "The Economics of Equilibrium with Indivisible Goods",
-          "doi": "10.1093/restud/rdaf106",
+          "title_en": "Coarse Bayesian Updating",
+          "doi": "10.1093/restud/rdag016",
           "authors": [
-            "Ravi Jagadeesan",
-            "Alexander Teytelboym"
+            "Alexander M Jakobsen"
           ],
-          "pages": "3245-3273",
-          "url": "https://doi.org/10.1093/restud/rdaf106",
+          "pages": "3812-3844",
+          "url": "https://doi.org/10.1093/restud/rdag016",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -848,15 +865,15 @@
           "year": 2026
         },
         {
-          "title_en": "Latent Heterogeneity in the Marginal Propensity to Consume",
-          "doi": "10.1093/restud/rdaf102",
+          "title_en": "Should Monetary Policy Care about Redistribution? Optimal Monetary and Fiscal Policy with Heterogeneous Agents",
+          "doi": "10.1093/restud/rdag019",
           "authors": [
-            "Daniel Lewis",
-            "Davide Melcangi",
-            "Laura Pilossoph"
+            "François Le Grand",
+            "Alaïs Martin-Baillon",
+            "Xavier Ragot"
           ],
-          "pages": "3274-3302",
-          "url": "https://doi.org/10.1093/restud/rdaf102",
+          "pages": "3845-3881",
+          "url": "https://doi.org/10.1093/restud/rdag019",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -866,14 +883,14 @@
           "year": 2026
         },
         {
-          "title_en": "A Robust Test for Weak Instruments for 2SLS with Multiple Endogenous Regressors",
-          "doi": "10.1093/restud/rdaf103",
+          "title_en": "Dynamic Regulation with Firm Linkages: Evidence from Texas",
+          "doi": "10.1093/restud/rdag013",
           "authors": [
-            "Daniel J Lewis",
-            "Karel Mertens"
+            "Matthew Leisten",
+            "Nicholas Vreugdenhil"
           ],
-          "pages": "3303-3336",
-          "url": "https://doi.org/10.1093/restud/rdaf103",
+          "pages": "3882-3910",
+          "url": "https://doi.org/10.1093/restud/rdag013",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -883,14 +900,14 @@
           "year": 2026
         },
         {
-          "title_en": "Firm Quality Dynamics and the Slippery Slope of Credit Intervention",
-          "doi": "10.1093/restud/rdaf100",
+          "title_en": "Normal Approximation in Large Network Models",
+          "doi": "10.1093/restud/rdag022",
           "authors": [
-            "Wenhao Li",
-            "Ye Li"
+            "Michael P Leung",
+            "Hyungsik Roger Moon"
           ],
-          "pages": "3337-3371",
-          "url": "https://doi.org/10.1093/restud/rdaf100",
+          "pages": "3911-3939",
+          "url": "https://doi.org/10.1093/restud/rdag022",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -900,15 +917,15 @@
           "year": 2026
         },
         {
-          "title_en": "Choice and Opportunity Costs",
-          "doi": "10.1093/restud/rdaf101",
+          "title_en": "Identification of Time-Inconsistent Models: The Case of Insecticide-Treated Nets",
+          "doi": "10.1093/restud/rdag018",
           "authors": [
-            "Paola Manzini",
-            "Marco Mariotti",
-            "Levent Ülkü"
+            "Aprajit Mahajan",
+            "Christian Michel",
+            "Alessandro Tarozzi"
           ],
-          "pages": "3372-3393",
-          "url": "https://doi.org/10.1093/restud/rdaf101",
+          "pages": "3940-3980",
+          "url": "https://doi.org/10.1093/restud/rdag018",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -918,13 +935,15 @@
           "year": 2026
         },
         {
-          "title_en": "Bridges",
-          "doi": "10.1093/restud/rdaf104",
+          "title_en": "Decision Theory for Treatment Choice Problems with Partial Identification",
+          "doi": "10.1093/restud/rdag015",
           "authors": [
-            "Anna Tompsett"
+            "José Luis Montiel Olea",
+            "Chen Qiu",
+            "Jörg Stoye"
           ],
-          "pages": "3394-3426",
-          "url": "https://doi.org/10.1093/restud/rdaf104",
+          "pages": "3981-4011",
+          "url": "https://doi.org/10.1093/restud/rdag015",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -934,13 +953,14 @@
           "year": 2026
         },
         {
-          "title_en": "Costly Multidimensional Screening",
-          "doi": "10.1093/restud/rdaf105",
+          "title_en": "Organizational Change and Reference-Dependent Preferences",
+          "doi": "10.1093/restud/rdag009",
           "authors": [
-            "Frank Yang"
+            "Klaus M Schmidt",
+            "Jonas von Wangenheim"
           ],
-          "pages": "3427-3461",
-          "url": "https://doi.org/10.1093/restud/rdaf105",
+          "pages": "4012-4036",
+          "url": "https://doi.org/10.1093/restud/rdag009",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -951,27 +971,29 @@
         }
       ],
       "error": null,
-      "updated_at": "2026-11-02T01:30:42.522215+00:00",
+      "updated_at": "2026-12-01T09:13:26.986240+00:00",
       "source": "出版社卷期核对 / Crossref 目录元数据",
       "status": "updated",
-      "checked_at": "2026-11-02T01:30:42.522215+00:00",
+      "checked_at": "2026-12-01T09:13:26.986240+00:00",
       "volume": 93,
-      "issue": 5,
+      "issue": 6,
       "year": 2026,
       "toc_scope": "research_articles"
     },
     {
       "name": "Econometrica",
-      "issue_title": "Volume 94, Issue 5 (September 2026)",
-      "issue_url": "https://www.econometricsociety.org/publications/econometrica/browse/issue/2026/09/5",
+      "issue_title": "Volume 94, Issue 6 (November 2026)",
+      "issue_url": "https://www.econometricsociety.org/publications/econometrica/browse/issue/2026/11/6",
       "papers": [
         {
-          "title_en": "Physician Behavior in the Presence of a Secondary Market: The Case of Prescription Opioids",
-          "doi": "10.3982/ECTA20884",
+          "title_en": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
+          "doi": "10.3982/ECTA24013",
           "authors": [
-            "Molly Schnell"
+            "Mark Aguiar",
+            "Benjamin Moll",
+            "Florian Scheuer"
           ],
-          "url": "https://doi.org/10.3982/ECTA20884",
+          "url": "https://doi.org/10.3982/ECTA24013",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -981,12 +1003,12 @@
           "year": 2026
         },
         {
-          "title_en": "Causal Inference for Spatial Treatments",
-          "doi": "10.3982/ECTA21571",
+          "title_en": "Production Function Estimation with Factor-Augmenting Technology: An Application to Markups",
+          "doi": "10.3982/ECTA19299",
           "authors": [
-            "Michael Pollmann"
+            "Mert Demirer"
           ],
-          "url": "https://doi.org/10.3982/ECTA21571",
+          "url": "https://doi.org/10.3982/ECTA19299",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -996,15 +1018,12 @@
           "year": 2026
         },
         {
-          "title_en": "Curtailing False News, Amplifying Truth",
-          "doi": "10.3982/ECTA22524",
+          "title_en": "The Social Learning Barrier",
+          "doi": "10.3982/ECTA24769",
           "authors": [
-            "Sergei Guriev",
-            "Emeric Henry",
-            "Théo Marquis",
-            "Ekaterina Zhuravskaya"
+            "Florian Brandl"
           ],
-          "url": "https://doi.org/10.3982/ECTA22524",
+          "url": "https://doi.org/10.3982/ECTA24769",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1014,13 +1033,13 @@
           "year": 2026
         },
         {
-          "title_en": "The Random Priority Mechanism is Uniquely Simple, Efficient, and Fair",
-          "doi": "10.3982/ECTA23230",
+          "title_en": "From Predictive Algorithms to the Automatic Generation of Anomalies",
+          "doi": "10.3982/ECTA22958",
           "authors": [
-            "Marek Pycia",
-            "Peter Troyan"
+            "Sendhil Mullainathan",
+            "Ashesh Rambachan"
           ],
-          "url": "https://doi.org/10.3982/ECTA23230",
+          "url": "https://doi.org/10.3982/ECTA22958",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1030,15 +1049,13 @@
           "year": 2026
         },
         {
-          "title_en": "Why Do Workers Dislike Inflation? Wage Erosion and Conflict Costs",
-          "doi": "10.3982/ECTA23874",
+          "title_en": "Intermediate Input Substitutability",
+          "doi": "10.3982/ECTA21141",
           "authors": [
-            "Joao Guerreiro",
-            "Jonathon Hazell",
-            "Chen Lian",
-            "Christina Patterson"
+            "Alessandra Peter",
+            "Cian Ruane"
           ],
-          "url": "https://doi.org/10.3982/ECTA23874",
+          "url": "https://doi.org/10.3982/ECTA21141",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1048,15 +1065,13 @@
           "year": 2026
         },
         {
-          "title_en": "Promoting Women to Managerial Roles in the Bangladeshi Garment Sector",
-          "doi": "10.3982/ECTA18759",
+          "title_en": "Two-Sided Markets Shaped by Platform-Guided Search",
+          "doi": "10.3982/ECTA22288",
           "authors": [
-            "Rocco Macchiavello",
-            "Andreas Menzel",
-            "Atonu Rabbani",
-            "Christopher Woodruff"
+            "Kwok Hao Lee",
+            "Leon Musolff"
           ],
-          "url": "https://doi.org/10.3982/ECTA18759",
+          "url": "https://doi.org/10.3982/ECTA22288",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1066,12 +1081,15 @@
           "year": 2026
         },
         {
-          "title_en": "Security Design Under Common-Value Competition",
-          "doi": "10.3982/ECTA21366",
+          "title_en": "Why Are the Wealthiest So Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
+          "doi": "10.3982/ECTA23194",
           "authors": [
-            "Yue Yuan"
+            "Joachim Hubmer",
+            "Elin Halvorsen",
+            "Sergio Salgado",
+            "Serdar Ozkan"
           ],
-          "url": "https://doi.org/10.3982/ECTA21366",
+          "url": "https://doi.org/10.3982/ECTA23194",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1081,13 +1099,12 @@
           "year": 2026
         },
         {
-          "title_en": "Locally Robust Semiparametrically Efficient Bayesian Inference",
-          "doi": "10.3982/ECTA23242",
+          "title_en": "Extreme Value Theory with Heterogeneous Agents",
+          "doi": "10.3982/ECTA22276",
           "authors": [
-            "Ulrich Müller",
-            "Andriy Norets"
+            "Sephorah Mangin"
           ],
-          "url": "https://doi.org/10.3982/ECTA23242",
+          "url": "https://doi.org/10.3982/ECTA22276",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1097,14 +1114,13 @@
           "year": 2026
         },
         {
-          "title_en": "The Role of Trade in Premature Deindustrialization and Industry Polarization",
-          "doi": "10.3982/ECTA20428",
+          "title_en": "Coalitions in Repeated Games",
+          "doi": "10.3982/ECTA23921",
           "authors": [
-            "Michael Sposi",
-            "Kei‐Mu Yi",
-            "Jing Zhang"
+            "S. Nageeb Ali",
+            "Ce Liu"
           ],
-          "url": "https://doi.org/10.3982/ECTA20428",
+          "url": "https://doi.org/10.3982/ECTA23921",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1114,14 +1130,13 @@
           "year": 2026
         },
         {
-          "title_en": "Genetic Prediction and Adverse Selection",
-          "doi": "10.3982/ECTA24284",
+          "title_en": "Optimal Formula Instruments",
+          "doi": "10.3982/ECTA24250",
           "authors": [
-            "Eduardo Azevedo",
-            "Jonathan P. Beauchamp",
-            "Richard Karlsson Linnér"
+            "Kirill Borusyak",
+            "Peter Hull"
           ],
-          "url": "https://doi.org/10.3982/ECTA24284",
+          "url": "https://doi.org/10.3982/ECTA24250",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1131,13 +1146,13 @@
           "year": 2026
         },
         {
-          "title_en": "Screening Property Rights for Innovation",
-          "doi": "10.3982/ECTA22363",
+          "title_en": "Informal Redistribution Through Work",
+          "doi": "10.3982/ECTA22079",
           "authors": [
-            "William Matcham",
-            "Mark Schankerman"
+            "Elisa Macchi",
+            "Jeremia Stalder"
           ],
-          "url": "https://doi.org/10.3982/ECTA22363",
+          "url": "https://doi.org/10.3982/ECTA22079",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1147,13 +1162,32 @@
           "year": 2026
         },
         {
-          "title_en": "Causal Inference with Noisy Covariates: Heteroscedastic Measurement Error and Differential Privacy",
-          "doi": "10.3982/ECTA23897",
+          "title_en": "An Exact t-Test",
+          "doi": "10.3982/ECTA22545",
           "authors": [
-            "Anish Agarwal",
-            "Rahul Singh"
+            "Guillaume A. Pouliot"
           ],
-          "url": "https://doi.org/10.3982/ECTA23897",
+          "url": "https://doi.org/10.3982/ECTA22545",
+          "title_zh": "",
+          "abstract_en": "",
+          "abstract_zh": "",
+          "is_research": true,
+          "source": "Publisher / Crossref",
+          "journal": "Econometrica",
+          "year": 2026
+        },
+        {
+          "title_en": "Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri",
+          "doi": "10.3982/ECTA21760",
+          "authors": [
+            "Emilia Tjernström",
+            "Dalia Ghanem",
+            "Aleksandr Michuda",
+            "Oscar Barriga‐Cabanillas",
+            "Travis J. Lybbert",
+            "Jeffrey D. Michler"
+          ],
+          "url": "https://doi.org/10.3982/ECTA21760",
           "title_zh": "",
           "abstract_en": "",
           "abstract_zh": "",
@@ -1164,12 +1198,12 @@
         }
       ],
       "error": null,
-      "updated_at": "2026-11-02T01:30:42.522215+00:00",
+      "updated_at": "2026-12-01T09:13:26.986240+00:00",
       "source": "出版社卷期核对 / Crossref 目录元数据",
       "status": "updated",
-      "checked_at": "2026-11-02T01:30:42.522215+00:00",
+      "checked_at": "2026-12-01T09:13:26.986240+00:00",
       "volume": 94,
-      "issue": 5,
+      "issue": 6,
       "year": 2026,
       "toc_scope": "research_articles"
     }
@@ -2329,5 +2363,10 @@
       },
       "ok": true
     }
-  ]
+  ],
+  "working_check": {
+    "checked_at": "2026-12-01T09:14:06.181042+00:00",
+    "status": "failed",
+    "error": "topsight_unreachable"
+  }
 }
