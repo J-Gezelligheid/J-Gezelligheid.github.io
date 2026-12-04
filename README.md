@@ -5,7 +5,7 @@
 ## 个人资料与论文
 
 - 首页：`index.md`；教育经历：`biography.md`（`/biography/`）。
-- 发表成果：`publications.md` 与 `_data/publications.json`；中文题名先于英文，合作者和期刊分行展示。
+- 发表成果：`publications.md` 与 `_data/publications.json`。每篇用一个条目展示，先读完中文信息，再读英文信息。
 - 本轮来源与修改记录见 [profile_update_20261204.md](docs/profile_update_20261204.md)。
 
 ## 开始维护

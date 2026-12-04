@@ -1,6 +1,10 @@
-<div class="publication-entry">
-  <h3 lang="zh-CN">{% if include.paper.url != '' %}<a href="{{ include.paper.url | escape }}">{{ include.paper.title_zh | escape }}</a>{% else %}{{ include.paper.title_zh | escape }}{% endif %}</h3>
-  <p class="publication-title-en" lang="en">{{ include.paper.title_en | escape }}</p>
-  {% if include.paper.coauthors_zh != '' %}<p class="publication-authors"><span lang="zh-CN">与{{ include.paper.coauthors_zh | escape }}合作</span><br><span lang="en">With {{ include.paper.coauthors_en | escape }}</span></p>{% endif %}
-  <p class="publication-venue"><span lang="zh-CN">{{ include.paper.journal_zh | escape }}</span> · <span lang="en">{{ include.paper.journal_en | escape }}</span>{% if include.paper.year %} · {{ include.paper.year }}{% endif %}</p>
-</div>
+<li class="publication-entry">
+  <p>
+    <span lang="zh-CN">
+      <strong class="publication-title">{% if include.paper.url and include.paper.url != '' %}<a href="{{ include.paper.url | escape }}">{{ include.paper.title_zh | escape }}</a>{% else %}{{ include.paper.title_zh | escape }}{% endif %}</strong>，<cite>{{ include.paper.journal_zh | escape }}</cite>{% if include.paper.year %}，{{ include.paper.year }} 年{% endif %}{% if include.paper.coauthors_zh != '' %}（与{{ include.paper.coauthors_zh | escape }}合著）{% endif %}。
+    </span>
+    <span lang="en">
+      <strong class="publication-title-en">{{ include.paper.title_en | escape }}</strong>, <cite>{{ include.paper.journal_en | escape }}</cite>{% if include.paper.year %}, {{ include.paper.year }}{% endif %}{% if include.paper.coauthors_en != '' %} (with {{ include.paper.coauthors_en | escape }}){% endif %}.
+    </span>
+  </p>
+</li>
