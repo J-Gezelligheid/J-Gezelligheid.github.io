@@ -8,4 +8,5 @@
 - 《破解中国创新药崛起之谜》：与寇宗来合著，期刊《复旦金融评论》，2026 年；核验刊物官网目录与复旦经济学院转载页。官网 https://fisf.fudan.edu.cn/ffr/index/28（列作者、题名和 2026-10-15 日期）；文章 https://fisf.fudan.edu.cn/ffr/content/597 ；学院转载 https://econ.fudan.edu.cn/info/1025/47699.htm 。不同页面日期有差异，公开页仅展示已确认年份。
 - 新增 `academic-profile.css`，只作用于这三个页面，中文/英文通过 `lang` 标记；不依赖语言切换脚本，两种语言直接可读。
 - Codex with ChatGPT：已读取并按技能检查连接，提升权限重试后本地服务正常，但未启用外部连接，所需浏览器接口未就绪；没有执行 ChatGPT 网页规划/审查。按原主页写法整理中英文简介。CORDIS 工具未暴露，未虚构调用。
-- 校验与发布结果待完成后追加。
+- 内容提交 `65fafc4fab4c8f362fffb0e43e9136dcdf5531fb` 已普通快进发布。GitHub Pages run `47307219694`；线上首页、Biography、Publications 的双语结构、3段教育经历、8篇中文在前的成果、导航、旧格式移除与CSS版本均核对通过。
+- 构建与部署：https://github.com/J-Gezelligheid/J-Gezelligheid.github.io/actions/runs/47307219694 。本地三页 Liquid 渲染检查通过，离线站点检查0错误。未使用截图级视觉验收代替内容核对。
