@@ -2,6 +2,12 @@
 
 金才淇（Caiqi Jin / William）的个人主页维护仓库，基于现有 Jekyll / GitHub Pages 站点完整复制。
 
+## 个人资料与论文
+
+- 首页：`index.md`；教育经历：`biography.md`（`/biography/`）。
+- 发表成果：`publications.md` 与 `_data/publications.json`；中文题名先于英文，合作者和期刊分行展示。
+- 本轮来源与修改记录见 [profile_update_20261204.md](docs/profile_update_20261204.md)。
+
 ## 开始维护
 
 - [当前状态](STATE.md)、[任务列表](TASKS.md)、[变更记录](CHANGELOG.md)

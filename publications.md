@@ -2,21 +2,22 @@
 layout: page
 permalink: /publications/index.html
 title: Publications
+description: 金才淇的论文与评论文章 / Research and commentary by Caiqi Jin
 ---
 
-## 发表成果
+<link rel="stylesheet" href="/assets/css/academic-profile.css">
 
-- [1]谢谦,金才淇,刘维刚.数实技术融合与企业出口韧性[J].管理世界,2025,41(12):21-37+72+38-48.
-- [2]谢谦,毕文静,金才淇.税收激励与企业创新——基于固定资产加速折旧政策的检验[J].南开管理评论,2025,28(06):174-185+197.
-- [3]谢谦,金才淇.服务贸易发展机制创新：“十四五”回顾与“十五五”展望[J].改革与战略,2025,41(04):108-118.
-- [4]谢谦,金才淇.内陆自贸区建设与企业污染减排——来自全国税收调查的微观证据[J].数量经济技术经济研究,2025,42(05):136-156.
-- [5]谢谦,金才淇.跨境数据流动的共同关切、面临挑战与中国应对[J].学习与探索,2024,(08):114-125.
-- [6]谢谦,金才淇.生产网络视角下的产业结构升级：逻辑解构和实现路径[J].首都经济贸易大学学报,2023,25(03):32-42.
-  <br>
-
----
-
-## 工作论文
-
-- 中国创新药的崛起之谜：特征与解释，*IN PROGRESS.*
- <br>
+<div class="academic-profile">
+  <header class="profile-heading">
+    <p class="profile-kicker">PUBLICATIONS</p>
+    <h1>发表成果 <span lang="en">/ Publications</span></h1>
+  </header>
+  <section aria-labelledby="research-articles">
+    <h2 id="research-articles">学术论文 <span lang="en">/ Research Articles</span></h2>
+    {% for paper in site.data.publications.articles %}{% include publication-entry.html paper=paper %}{% endfor %}
+  </section>
+  <section aria-labelledby="commentary">
+    <h2 id="commentary">评论文章 <span lang="en">/ Commentary</span></h2>
+    {% for paper in site.data.publications.commentary %}{% include publication-entry.html paper=paper %}{% endfor %}
+  </section>
+</div>

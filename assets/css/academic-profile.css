@@ -1,0 +1,31 @@
+.academic-profile { --profile-ink: #253c4a; --profile-rule: #dce3e7; line-height: 1.85; }
+.academic-profile .profile-heading { border-bottom: 1px solid var(--profile-rule); margin-bottom: 1.7rem; padding-bottom: 1.2rem; }
+.academic-profile .profile-kicker { color: #607781; font-size: .75rem; letter-spacing: .15em; margin: 0 0 .5rem; }
+.academic-profile h1 { color: var(--profile-ink); font-size: 2rem; line-height: 1.35; margin: .3rem 0 .8rem; }
+.academic-profile h1 span { font-weight: 400; }
+.academic-profile h2 { color: var(--profile-ink); font-size: 1.3rem; line-height: 1.5; margin: 1.7rem 0 .8rem; }
+.academic-profile p, .academic-profile p + p { text-indent: 0; margin: .65rem 0; }
+.academic-profile .profile-english { color: #52636b; margin-bottom: 1.4rem; }
+.academic-profile .profile-links { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; margin: 1.2rem 0; }
+.academic-profile .research-interests { list-style: none; padding: 0; margin: .8rem 0; }
+.academic-profile .research-interests li { padding: .55rem 0; border-bottom: 1px solid var(--profile-rule); }
+.academic-profile .research-interests span { color: #52636b; display: block; font-size: .95rem; }
+.academic-profile .profile-motto { border-left: 2px solid var(--profile-rule); padding-left: 1rem; margin-top: 2rem; color: #607781; }
+.academic-profile .profile-motto p { margin: .2rem 0; }
+.academic-profile .education-entry { border-left: 2px solid var(--profile-rule); padding-left: 1.2rem; margin: 1.8rem 0 2.2rem; }
+.academic-profile .education-period { color: #607781; font-size: .85rem; }
+.academic-profile .education-entry h2 { margin-top: .4rem; }
+.academic-profile .education-entry h2 span[lang=en] { display: block; font-size: 1rem; font-weight: 400; color: #52636b; }
+.academic-profile .publication-entry { padding: 1.2rem 0 1.5rem; border-bottom: 1px solid var(--profile-rule); }
+.academic-profile .publication-entry h3 { font-size: 1.13rem; line-height: 1.65; margin: 0 0 .5rem; color: var(--profile-ink); }
+.academic-profile .publication-title-en { color: #52636b; line-height: 1.65; margin-top: .25rem; }
+.academic-profile .publication-authors { font-size: .9rem; line-height: 1.65; }
+.academic-profile .publication-authors span[lang=en] { color: #607781; }
+.academic-profile .publication-venue { font-size: .9rem; color: #52636b; }
+.academic-profile a:focus-visible { outline: 2px solid #2e6a81; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .academic-profile h1 { font-size: 1.65rem; }
+  .academic-profile .education-entry { padding-left: .85rem; }
+  .academic-profile .publication-entry h3 { font-size: 1.05rem; }
+  .academic-profile .education-period span[lang=en] { display: block; }
+}
