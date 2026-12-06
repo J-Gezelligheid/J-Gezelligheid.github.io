@@ -1,16 +1,17 @@
 # 上海人口密度图
 
-首页展示 2020 年上海市人口密度，使用 WorldPop / CIESIN 的公开模型估算。图像为数据可视化，柱体表示栅格人口密度。
+首页展示上海市 2026 年人口密度微浮雕。图面仅展示英文标题与地图，引用保存在 WebP 的 XMP 元数据及 `images/shanghai-population-credits.txt`。
 
-- 人口栅格：[WorldPop 中国 2020 年人口计数数据](https://hub.worldpop.org/geodata/summary?id=29818)，文件 `chn_ppp_2020_1km_Aggregated.tif`，WGS84、30 角秒（约 1 km），单位为人/格。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
-- 边界：[geoBoundaries 中国 ADM1 元数据](https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM1/)，2019 边界，`CHN-ADM1-43563684`，上海要素 `43563684B32591653033375`。原始边界标记为公有领域，来自 geoBoundaries 与 Wikimedia Commons。[源 GeoJSON](https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/CHN/ADM1/geoBoundaries-CHN-ADM1.geojson)。
-- 处理：以栅格中心是否位于市界内进行裁切，每格人口除以椭球面面积得到人/km²。保留 7,546 个估算人口大于零的格子。边界使用数据集原有的几何精度。
-- 渲染：柱高与颜色使用单调非线性映射，在正值密度的第 99.8 百分位（约 88,781 人/km²）封顶。最低正值使用暖米色，背景透明。显示角度和柱高是制图参数。
+- 人口和边界使用 [WorldPop Global2 R2025A v1](https://doi.org/10.5258/SOTON/WP00839) 的 2026 年人口模型估算，[上海行政区 691](https://api.worldpop.org/v3/units/691?year=2026)。栅格为 WGS84、3 角秒（赤道处约 100 米）、人/格。2026-12-06 通过 [WorldPop API](https://api.worldpop.org/v3/documentation) 下载上海范围的栅格。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- 每格人口除以 WGS84 椭球面面积，得到人/km²。使用原始 3 角秒栅格渲染 793,221 个估算人口大于零的格子，水域和无人口格显示为背景。
+- 柱高和浅粉至深紫红的颜色随密度单调增加，在正值密度的第 99.8 百分位（约 40,427 人/km²）封顶。光照、视角和垂直比例是制图参数。
 
-将全国栅格与提取出的上海 WGS84 GeoJSON 放入已忽略的 `.local/shanghai/`。使用已安装 `numpy Pillow rasterio shapely pyproj` 的 Python 运行：
+在仓库根目录使用安装了 `numpy Pillow rasterio shapely pyproj` 的 Python 和 `curl.exe`：
 
 ```powershell
-python scripts/render_population_relief.py --population .local/shanghai/chn_ppp_2020_1km_Aggregated.tif --boundary .local/shanghai/shanghai-full.geojson --output images/shanghai-population-2020.webp
+New-Item -ItemType Directory -Force .local/shanghai
+curl.exe --fail --output .local/shanghai/worldpop-shanghai-unit-2026.tif 'https://api.worldpop.org/v3/raster?unit_id=691&year=2026&resolution=100m'
+python scripts/render_population_relief.py --population .local/shanghai/worldpop-shanghai-unit-2026.tif --output images/shanghai-population-2026.webp --credits images/shanghai-population-credits.txt
 ```
 
-用 `--width 2400 --height 2100` 并将输出后缀改为 `.png` 可以另存高分辨率 PNG。更换城市时传入对应的 WGS84 人口计数栅格与城市边界即可。
+如果输入是尚未裁切的 WGS84 人口计数栅格，用 `--boundary` 传入对应的 GeoJSON 边界。

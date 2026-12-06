@@ -40,19 +40,12 @@ description: 金才淇，复旦大学经济学院博士生，研究国际贸易�
     </nav>
   </section>
 </div>
-<figure class="home-population">
+<figure class="home-population" lang="en">
   <figcaption>
-    <h2 lang="zh-CN">上海人口密度</h2>
-    <p class="home-map-subtitle" lang="en">Shanghai Population Density · 2020</p>
+    <span class="home-map-subtitle">Population Density</span>
+    <h2>Shanghai</h2>
   </figcaption>
-  <img class="home-map-image" lang="zh-CN" src="/images/shanghai-population-2020.webp" width="1600" height="1200" alt="上海市 2020 年三维人口密度图。中心城区形成较高的深红色柱群，郊区与岛屿以较低的金色柱呈现。">
-  <div class="home-map-key">
-    <span lang="zh-CN">低</span><span class="home-map-ramp" aria-hidden="true"></span><span lang="zh-CN">高</span>
-    <span class="home-map-unit">人 / km² · people / km²</span>
-  </div>
-  <p class="home-map-source" lang="zh-CN">2020 年估算 · 30″ 栅格（约 1 km） · 高度与颜色采用非线性尺度</p>
-  <p class="home-map-source" lang="en">2020 estimate · 30″ grid (approx. 1 km) · compressed height and color scales</p>
-  <p class="home-map-source"><a href="https://hub.worldpop.org/geodata/summary?id=29818">WorldPop / CIESIN</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) · <a href="https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM1/">geoBoundaries</a></p>
+  <img class="home-map-image" src="/images/shanghai-population-2026.webp" width="1800" height="1200" alt="Population density relief of Shanghai based on 2026 estimates. The highest peaks cluster in the urban core.">
 </figure>
 </div>
 

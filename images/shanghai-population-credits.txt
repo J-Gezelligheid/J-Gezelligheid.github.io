@@ -1,0 +1,12 @@
+Shanghai population density relief
+
+Population and Shanghai administrative mask: WorldPop Global2 R2025A v1, 2026
+constrained population estimates, 3 arc seconds, Shanghai admin unit 691.
+Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T.,
+Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T.,
+Tatem A., and Sorichetta A. (2025). WorldPop, University of Southampton.
+https://doi.org/10.5258/SOTON/WP00839
+
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Adapted into a density relief: estimated counts divided by cell area and
+mapped to nonlinear heights and colors with clipping at the 99.8th percentile.
