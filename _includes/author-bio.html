@@ -52,19 +52,3 @@
   </ul>
 </div>
 {% endif %}
-
-{% if page.url contains '/drug-watch/' %}
-<div class="drug-watch-side-toc">
-  <h5>Drug Watch TOC</h5>
-  <ul>
-    {% assign categories = site.data.drug_watch.categories %}
-    {% if categories and categories.size > 0 %}
-    {% for category in categories %}
-    <li><a href="#{{ category.id }}">{{ category.name }}</a></li>
-    {% endfor %}
-    {% endif %}
-    <li><a href="#source-pool">Source Pool</a></li>
-    <li><a href="#update-guide">Update Guide</a></li>
-  </ul>
-</div>
-{% endif %}

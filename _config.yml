@@ -46,8 +46,6 @@ links:
     url: /frontier/
   - title: Teaching & Research
     url: /Teaching & Research/
-  - title: Drug Watch
-    url: /drug-watch/
   # - title: Awards
   #   url: /awards/
   # - title: Photograph
@@ -90,6 +88,7 @@ disqus:
   shortname: lancecai
 
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace", "README.md", "AGENTS.md", "STATE.md", "TASKS.md", "CHANGELOG.md", "docs", "scripts", "tests", "requirements.txt", ".local", ".venv", ".env", ".env.example"]
+exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace", "README.md", "AGENTS.md", "STATE.md", "TASKS.md", "CHANGELOG.md", "docs", "scripts", "tests", "requirements.txt", ".local", ".venv", ".env", ".env.example",
+  "drug-watch.md", "assets/css/drug-watch.css", "assets/js/drug-watch.js"]
 
 # Latest update in 2025/1/5 by Caiqi Jin.

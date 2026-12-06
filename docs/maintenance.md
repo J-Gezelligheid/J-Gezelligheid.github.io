@@ -20,17 +20,17 @@
 
 ## 更新入口
 
-| 任务 | Drug Watch | Frontier |
+| 任务 | Drug Watch（归档） | Frontier |
 | --- | --- | --- |
 | 内容数据 | `_data/drug_watch.json` | `_data/frontier.json` |
 | 页面结构 | `drug-watch.md` | `frontier.md` |
 | 样式 | `assets/css/drug-watch.css` | `assets/css/frontier-enhanced.css` |
 | 交互 | `assets/js/drug-watch.js` | `assets/js/frontier-enhanced.js` |
 | 更新程序 | `scripts/update_drug_watch.py` | `scripts/update_frontier.py` |
-| 固定 URL | `/drug-watch/` | `/frontier/` |
+| 站点 URL | 已下线 | `/frontier/` |
 | 详细说明 | [drug_watch.md](drug_watch.md) | [frontier.md](frontier.md) |
 
-`drug_watch` 是数据键和脚本命名；公开页面使用 `drug-watch`，两者不应统一重命名。
+Drug Watch 的文件和数据留存于仓库，已停止内容更新。
 
 ## 安装与离线检查
 

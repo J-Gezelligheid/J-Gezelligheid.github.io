@@ -12,13 +12,13 @@
 
 - [当前状态](STATE.md)、[任务列表](TASKS.md)、[变更记录](CHANGELOG.md)
 - [仓库结构与维护流程](docs/maintenance.md)
-- [Drug Watch 数据与更新入口](docs/drug_watch.md)
+- [Drug Watch 归档说明](docs/drug_watch.md)
 - [Frontier 数据与更新入口](docs/frontier.md)
 - [Gmail / TopSight 接入计划与状态](docs/source_integration.md)
 - [整理与检查报告](docs/audit_20261013.md)
 - [原 README](docs/original_readme.md)
 
-Frontier 已接入 TopSight，提供综合经济学主题选读，并设置每月 1 日 09:00（北京时间）更新并自动发布；操作与失败保护见栏目维护说明。Drug Watch 后续接入 Gmail，尚未读取邮件。公开 URL 保留。
+Frontier 已接入 TopSight，提供综合经济学主题选读，并设置每月 1 日 09:00（北京时间）更新并自动发布；操作与失败保护见栏目维护说明。Drug Watch 已下线并停止维护。
 
 ```powershell
 python scripts/validate_site.py

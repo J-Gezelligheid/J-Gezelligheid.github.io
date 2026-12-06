@@ -1,5 +1,7 @@
 # STATE
 
+2026-12-06：Drug Watch 从站点导航和发布产物撤下。原有页面、数据和更新脚本归档，Gmail 接入计划停止。
+
 2026-12-06：Teaching & Research 按类型展示项目，补录 2026 年秋季助教课程与杭州调研，学术论坛按活动名称展示。
 
 2026-12-06：首页右侧上海人口密度图更新为 WorldPop 2026 年 3 角秒人口模型估算。采用浅底微浮雕、深紫红峰值和简洁英文标题。数据出处与生成方法见 `docs/shanghai_population_map.md`。
@@ -59,7 +61,6 @@ Codex with ChatGPT 连接检查正常，但所需 control-in-app-browser 技能/
 
 1. 下一次月度更新继续检查五刊可用记录；不要把保留的历史快照标成新数据。
 2. 每月 1 日北京时间 09:00，按 `docs/frontier.md` 更新并自动发布；当前聊天 heartbeat `frontier` 已创建且为 ACTIVE。
-3. 后续核对 Gmail 药物资讯邮件的 label / 发送者和时间窗口，生成 Drug Watch 候选内容。
 
 ## 已完成
 

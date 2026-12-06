@@ -1,8 +1,8 @@
 # 下一阶段数据源接入
 
-2026-10-13 研究者指定：Drug Watch 通过 Gmail 更新，Frontier 依托 TopSight 更新。2026-10-14 已完成 TopSight MCP 安装与配置；Frontier 已完成 TopSight 主题选文转换，Drug Watch 待接入。
+2026-10-13 研究者指定：Drug Watch 通过 Gmail 更新，Frontier 依托 TopSight 更新。2026-10-14 已完成 TopSight MCP 安装与配置；Frontier 已完成 TopSight 主题选文转换。2026-12-06 Drug Watch 下线，Gmail 接入计划归档。
 
-## Gmail → Drug Watch
+## Gmail → Drug Watch（归档）
 
 - 研究者已确认 Gmail 安装完成，Gmail 工具已在会话中出现；尚未读取邮件。
 - 连接后先识别药物、临床试验、监管和产业资讯订阅邮件，并确定专用 label / 发送者名单与时间窗口。

@@ -1,6 +1,6 @@
 # Drug Watch 维护说明
 
-后续数据源已确定为 Gmail，连接状态与接入要求见 [source_integration.md](source_integration.md)。以下说明记录目前仓库已有实现。
+2026-12-06，Drug Watch 下线。页面、数据和更新脚本留存于仓库。以下为历史实现说明。
 
 ## 数据契约
 
