@@ -25,7 +25,7 @@
 </head>
 
 
-<body class="page" itemscope itemtype="http://schema.org/WebPage">
+<body class="page{% if page.home_split %} page-home-split{% endif %}" itemscope itemtype="http://schema.org/WebPage">
 
 {% include chrome-frame.html %}
 
@@ -35,10 +35,12 @@
   <img src="{{ site.url }}/images/{{ page.image.feature }}" alt="{{ page.title }} feature image" itemprop="primaryImageOfPage">
 </div><!-- /.image-wrap -->{% endif %}
 
-<div id="main" role="main"  itemprop="mainContentOfPage">
+<div id="main"{% if page.home_split %} class="home-split-main"{% endif %} role="main" itemprop="mainContentOfPage">
+  {% unless page.home_split %}
   <div class="article-author-top">
     {% include author-bio.html %}
   </div>
+  {% endunless %}
   <article itemscope itemtype="http://schema.org/CreativeWork">
   {% comment %}
     <div class="headline-wrap">
