@@ -1,4 +1,4 @@
-Shanghai population density relief
+Urban Gravity — Shanghai population relief and simulated spatial interaction
 
 Population and Shanghai administrative mask: WorldPop Global2 R2025A v1, 2026
 constrained population estimates, 3 arc seconds, Shanghai admin unit 691.
@@ -8,5 +8,8 @@ Tatem A., and Sorichetta A. (2025). WorldPop, University of Southampton.
 https://doi.org/10.5258/SOTON/WP00839
 
 Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
-Adapted into a density relief: estimated counts divided by cell area and
-mapped to nonlinear heights and colors with clipping at the 99.8th percentile.
+The interactive map and its preview aggregate counts over 3 x 3 cells.
+Height follows population per square kilometre, clipped at the 99.95th
+percentile of positive densities. The gravity model uses 32 catchments and
+unclipped population totals. All links are simulations.
+The earlier static relief uses the native grid and a 99.8th percentile cap.
