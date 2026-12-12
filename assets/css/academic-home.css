@@ -8,9 +8,15 @@
   --display: Baskerville, "Baskerville Old Face", "Times New Roman", serif;
   --sans: "Segoe UI", system-ui, "Microsoft YaHei", sans-serif;
   --measure: min(90%, 1460px);
-  background: var(--paper);
+  --wash: #f7e4dc;
+  background: radial-gradient(ellipse at 87% 14%, var(--wash), transparent 58%), var(--paper);
   color: var(--ink);
 }
+
+.page-home-split:has([data-season="spring"]) { --wash: #f9dedf; --brass: #965363; }
+.page-home-split:has([data-season="summer"]) { --wash: #d3ebe1; --brass: #337167; }
+.page-home-split:has([data-season="autumn"]) { --wash: #f8e1c2; }
+.page-home-split:has([data-season="winter"]) { --wash: #dce7f3; --brass: #506786; }
 
 .page-home-split .navigation-wrapper {
   box-sizing: border-box;
@@ -106,7 +112,7 @@
 .home-split .profile-portrait {
   width: clamp(74px, 6.1vw, 92px);
   margin: 0 0 12px 24px;
-  border-radius: 2px;
+  border-radius: 8px;
 }
 
 .home-split .home-intro h1 + p { clear: both; }
@@ -158,7 +164,8 @@
 
 .home-split .home-population {
   --gold: #efbd88;
-  --mist: #b4cbc9;
+  --mist: #f4f4ec;
+  --sky-ink: #253f4c;
   --inset: clamp(20px, 3vw, 46px);
   position: sticky;
   top: 24px;
@@ -170,11 +177,14 @@
   container-type: inline-size;
   overflow: hidden;
   color: #fff7e7;
-  background: #071923;
+  background: linear-gradient(#f7ddd2, #fff2d6 26%, #966877 75%, #492f40);
+  border-radius: 18px;
+  box-shadow: 0 16px 48px -23px #263e4d59;
   height: clamp(510px, min(51vw, 100svh - 152px), 870px);
 }
 
 .home-split .home-population.is-expanded {
+  border-radius: 0;
   position: fixed;
   inset: 0;
   width: 100%;
@@ -184,7 +194,28 @@
 
 body:has(.home-population.is-expanded) { overflow: hidden; }
 .home-population [hidden] { display: none !important; }
-.gravity-poster img { display: block; width: 100%; height: 100%; object-fit: contain; margin: 0; }
+.gravity-poster {
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+.gravity-poster::before {
+  content: "";
+  position: absolute;
+  inset: -8%;
+  background: center / 100% 100% no-repeat url("/images/shanghai-gravity.webp?v=seasons1");
+  filter: blur(20px);
+}
+.gravity-poster img {
+  position: relative;
+  display: block;
+  width: min(100cqw, 96.66cqh);
+  height: auto;
+  margin: 0;
+  mask-image: linear-gradient(transparent, black 12% 87%, transparent),
+    linear-gradient(to right, transparent, black 5% 95%, transparent);
+  mask-composite: intersect;
+}
 .gravity-poster span {
   position: absolute;
   left: var(--inset);
@@ -199,7 +230,7 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
   z-index: 1;
   padding: 0;
   margin: 0;
-  color: inherit;
+  color: var(--sky-ink);
   pointer-events: none;
 }
 
@@ -210,8 +241,45 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
   text-transform: uppercase;
 }
 
-.home-population .gravity-kicker { color: var(--gold); }
+.home-population[data-period="night"] { --sky-ink: #fff5df; }
+.gravity-weather {
+  display: flex;
+  align-items: center;
+  gap: clamp(6px, 1.6cqw, 12px);
+  margin-top: 10px;
+  pointer-events: auto;
+}
+
+.gravity-weather select, .gravity-weather button {
+  box-sizing: border-box;
+  width: auto;
+  height: 32px;
+  margin: 0;
+  border: 1px solid #ffffff80;
+  border-radius: 20px;
+  padding: 0 9px;
+  cursor: pointer;
+  background: #fffaf0a6;
+  color: #233e48;
+  font: 500 clamp(12px, 1.85cqw, 15px)/1 var(--sans) !important;
+}
+
+.gravity-weather select { padding-right: 3px; }
+.gravity-weather button[aria-pressed="true"] { color: #fffef6; background: #31555a; }
+.gravity-weather button::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 5px 2px 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.gravity-weather button[aria-pressed="true"]::before { background: #ace6cc; border-color: transparent; }
+.gravity-weather :hover, .gravity-weather :focus-visible { border-color: currentColor; }
+.gravity-weather :focus-visible, .gravity-tools button:focus-visible { outline-color: var(--sky-ink); }
 .home-split .home-population h2 {
+  width: fit-content;
   margin: 8px 0 0;
   color: inherit;
   letter-spacing: -.035em;
@@ -248,12 +316,12 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
   height: 38px;
   padding: 0;
   border-radius: 50%;
-  border: 1px solid #b2d2d354;
-  background: #09192340;
-  color: #e3ebe6;
+  border: 1px solid #ffffff8f;
+  background: #fffaf0a6;
+  color: #233e48;
 }
 
-.gravity-tools button:hover { color: var(--gold); border-color: currentColor; }
+.gravity-tools button:hover { background: #fffaf0; border-color: currentColor; }
 .gravity-tools button::before {
   content: "";
   box-sizing: border-box;
@@ -286,6 +354,7 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
 
 .gravity-controls {
   position: absolute;
+  z-index: 2;
   bottom: calc(var(--inset) * .8);
   left: var(--inset);
   right: var(--inset);
@@ -308,7 +377,7 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
 }
 
 .gravity-meta { padding-bottom: 15px; }
-.gravity-hint { color: #a3bbbf; }
+.gravity-hint { color: #e3eeec; }
 .gravity-clear {
   padding: 2px 0;
   border: 0;
@@ -422,7 +491,7 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
   .page-home-split .navigation-wrapper { flex-direction: column; align-items: start; padding: 20px 0; }
   .home-split { grid-template-columns: 1fr; gap: 32px; }
   .home-split .home-population { position: relative; grid-area: auto; top: auto; }
-  .home-split .home-population:not(.is-expanded) { height: clamp(410px, 93vw, 670px); }
+  .home-split .home-population:not(.is-expanded) { height: clamp(450px, 102vw, 700px); }
   .home-split .home-english { grid-column: auto; padding-top: 0; border: 0; }
 }
 
@@ -438,12 +507,15 @@ body:has(.home-population.is-expanded) { overflow: hidden; }
 }
 
 @media (max-width: 355px) {
+  .gravity-weather { gap: 4px; }
+  .gravity-weather select, .gravity-weather button { padding-left: 6px; }
   .gravity-hint { max-width: 10em; text-align: right; }
   .gravity-controls, .gravity-controls label { font-size: 11px !important; }
   .gravity-note { padding: 12px; }
 }
 
 @media (max-height: 540px) {
+  .gravity-weather { margin-top: 5px; }
   .home-split .home-population { --inset: 16px; }
   .home-split .home-population:not(.is-expanded) { height: max(360px, 100svh); }
   .home-split .home-population h2 { font-size: 32px !important; }

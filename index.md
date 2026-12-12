@@ -26,9 +26,24 @@ description: 金才淇，复旦大学经济学院博士生，研究国际贸易�
     <figcaption>
       <span class="gravity-kicker">Shanghai &nbsp; / &nbsp; 2026</span>
       <h2 id="gravity-title">Urban Gravity</h2>
+      <div class="gravity-weather" role="group" aria-label="Shanghai scenery" hidden>
+        <select aria-label="Season" id="gravity-season">
+          <option value="spring">Spring</option>
+          <option value="summer">Summer</option>
+          <option value="autumn">Autumn</option>
+          <option value="winter">Winter</option>
+        </select>
+        <select aria-label="Time of day" id="gravity-period">
+          <option value="morning">Morning</option>
+          <option value="noon">Noon</option>
+          <option value="evening">Evening</option>
+          <option value="night">Night</option>
+        </select>
+        <button type="button" aria-pressed="true" aria-label="Follow Shanghai time" title="Follow Shanghai time">Auto</button>
+      </div>
     </figcaption>
     <div class="gravity-poster">
-      <img src="/images/shanghai-gravity.webp" width="1420" height="1469" alt="Shanghai’s estimated population density in 2026. Arcs show simulated economic links between population centers.">
+      <img src="/images/shanghai-gravity.webp?v=seasons1" width="1420" height="1469" alt="Shanghai’s estimated population density in 2026. Arcs show simulated economic links between population centers.">
       <span>Simulated flows · Distance decay β = 1.2</span>
     </div>
     <div class="gravity-scene" hidden>
@@ -46,6 +61,7 @@ description: 金才淇，复旦大学经济学院博士生，研究国际贸易�
               <p>Height shows estimated population density. Each of the 32 centers represents people living closer to it than to any other center.</p>
               <p><i>Fᵢⱼ ∝ Pᵢ Pⱼ / dᵢⱼ<sup>β</sup></i></p>
               <p>Larger populations strengthen links. Raising β favors nearby centers. Mean distance weights each pair by its simulated flow.</p>
+              <p>Auto follows Shanghai time. Seasons and light change the scenery only.</p>
             </div>
           </details>
           <span class="gravity-hint">Drag to rotate · Select a center</span>
